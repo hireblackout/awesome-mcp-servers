@@ -117,7 +117,7 @@ For cybersecurity, code quality, and vulnerability management.
 
 | MCP | GitHub Stars | Status | Best For | Note |
 |-----|-------------|--------|----------|------|
-| [Insomnia Security MCP](https://github.com/vulnz/insomnia-mcp) | 159 SAST/taint, live secrets, Web DAST, OSINT, 21k+ CVE & Outbound Network Tunnel v4.0 tools | `https://mcp.insom.ai/mcp` | Bearer / OAuth 2.1 | MIT Bridge / 50 Free Credits |
+| [Insomnia Security MCP](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) | 159 SAST/taint, live secrets, Web DAST, OSINT, 21k+ CVE & Outbound Network Tunnel v4.0 tools | `https://mcp.insom.ai/mcp` | Bearer / OAuth 2.1 | MIT Bridge / 50 Free Credits |
 | **Gemini CLI Security** | 243 | ⭐⭐⭐⭐⭐ | Vulnerability scanning in code changes | Google-maintained |
 | **SonarQube** | 174 | ⭐⭐⭐⭐ | Static code analysis + AI | Enterprise-grade |
 | **Code Review** | 186 | ⭐⭐⭐⭐ | PR code analysis | Google |
