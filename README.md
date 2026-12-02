@@ -123,6 +123,7 @@ For cybersecurity, code quality, and vulnerability management.
 | **Snyk** | 7 | ⭐⭐⭐⭐ | Dependency vulnerability scanning | Security-focused |
 | **Metasploit Orchestrator** | — | ⭐⭐⭐⭐ | Automated exploitation, pen testing | hireblackout |
 | **Chrome DevTools (Automation)** | 8 | ⭐⭐⭐⭐ | 91% accuracy element detection | diegorafs fork |
+| **SoloKnuckle** | 0 | ⭐⭐⭐ | Production hygiene/security gate checks (secrets, lint, a11y, forbidden patterns) via CLI + MCP | [z99wE/soloknuckle](https://github.com/z99wE/soloknuckle) |
 
 **Best for cybersecurity research:**
 1. Gemini CLI Security → Catch vulns in pull requests
