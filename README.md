@@ -180,6 +180,7 @@ For cybersecurity, code quality, and vulnerability management.
 - **Pinecone** (45 downloads) - Vector database
 - **[Roundtable](https://roundtable.now)** - Multi-model AI debates: GPT-4o, Claude, Gemini & 200+ models discuss your question, then a moderator synthesizes the best answer. 13 tools including `consult_council`, `review_code`, `debug_issue`, and `design_architecture`. [GitHub](https://github.com/deadpixel/roundtable-dashboard) | [MCP Server](https://mcp.roundtable.now/mcp)
 - **[RunAPI](https://runapi.ai/mcp)** - Model discovery and AI image, video, music/audio, text-to-speech, and LLM jobs. [GitHub](https://github.com/runapi-ai/mcp) | `npx -y @runapi.ai/mcp`
+- **[Kling AI](https://kling.ai/app/mcp/guide)** - Official OAuth 2.1 remote MCP server and skills for text-to-video, image-to-video, omni-reference, motion control, image editing, and reusable Elements. [GitHub](https://github.com/klingai-tech/claude-plugin) | [MCP Server](https://kling.ai/mcp/plugin)
 
 ### Social Media
 
