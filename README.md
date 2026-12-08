@@ -194,6 +194,7 @@ For cybersecurity, code quality, and vulnerability management.
 ### Finance & Trading
 
 - **[Longbridge MCP](https://github.com/longbridge/longbridge-mcp)** - Official Longbridge brokerage MCP — 145 tools for US/HK real-time quotes, options, trading, fundamentals, IPO, alerts, DCA & portfolio. (streamable-http, OAuth 2.1) | [MCP Server](https://openapi.longbridge.com/mcp)
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** - MIT-licensed hosted keyless docs MCP (`https://imbawallet.com/mcp/docs`) and Ed25519 spend MCP for issuing USDT-funded virtual Visa/Mastercard cards (Apple/Google Pay), travel eSIMs (150+ countries), ~20,000 gift cards, and KYT checks.
 
 ---
 
