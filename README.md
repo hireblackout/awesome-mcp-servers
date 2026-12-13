@@ -194,6 +194,7 @@ For cybersecurity, code quality, and vulnerability management.
 ### Finance & Trading
 
 - **[Longbridge MCP](https://github.com/longbridge/longbridge-mcp)** - Official Longbridge brokerage MCP — 145 tools for US/HK real-time quotes, options, trading, fundamentals, IPO, alerts, DCA & portfolio. (streamable-http, OAuth 2.1) | [MCP Server](https://openapi.longbridge.com/mcp)
+- **[Holosol SuperRPC & FTL MCP](https://github.com/staccDOTsol/holosol-adapters)** - Multi-chain Solana + 13 EVM JSON-RPC (8 tools) and 78-endpoint Solana DeFi LP, analytics, and atomic composer paid per call via x402 USDC with no accounts or API keys. (streamable-http, Official MCP Registry `xyz.holosol/superrpc` & `xyz.holosol/ftl-composer`) | [SuperRPC MCP](https://holosol.xyz/mcp) | [FTL MCP](https://ftl.holosol.xyz/mcp)
 
 ---
 
