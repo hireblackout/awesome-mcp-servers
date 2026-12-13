@@ -194,6 +194,7 @@ For cybersecurity, code quality, and vulnerability management.
 ### Finance & Trading
 
 - **[Longbridge MCP](https://github.com/longbridge/longbridge-mcp)** - Official Longbridge brokerage MCP — 145 tools for US/HK real-time quotes, options, trading, fundamentals, IPO, alerts, DCA & portfolio. (streamable-http, OAuth 2.1) | [MCP Server](https://openapi.longbridge.com/mcp)
+- **[Unhidea Wall Street Research MCP](https://unhidea.com/en/mcp)** - Remote Streamable HTTP & OAuth 2.0 MCP server with 14 Wall Street sell-side equity research tools: cross-bank company packs, sourced rating/target-price histories, evidence retrieval, and point-in-time replay. [GitHub](https://github.com/lijiumixin/unhidea-research-mcp) | [MCP Server](https://mcp.unhidea.com/mcp)
 
 ---
 
