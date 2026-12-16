@@ -172,6 +172,7 @@ For cybersecurity, code quality, and vulnerability management.
 - **Postman** (102 downloads) - API testing & management
 - **Atlassian/Jira** (96 downloads) - Issue tracking integration
 - **Monday.com** (336 downloads) - Project management
+- **[USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp)** - Zero-API-key USPS physical mail MCP server (17 tools) for First-Class letters ($2.49), Handwritten Letters ($5.99), Certified Mail + Electronic Return Receipt ($12.99), photo postcards ($1.99), and EDDM drops via 1-click Stripe Checkout or HTTP x402 Base USDC. (streamable-http, no auth) | [MCP Server](https://mcpmails.com/mcp/physical)
 
 ### AI & ML
 
