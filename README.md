@@ -333,6 +333,7 @@ cursor mcp add
 - [Gemini CLI Extensions Directory](https://geminicli.com/extensions/)
 - [MCP Market Leaderboard](https://mcpmarket.com/leaderboards)
 - [Awesome MCP Servers Directory](https://mcpservers.org)
+- [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 ---
 
