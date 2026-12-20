@@ -180,6 +180,7 @@ For cybersecurity, code quality, and vulnerability management.
 - **Pinecone** (45 downloads) - Vector database
 - **[Roundtable](https://roundtable.now)** - Multi-model AI debates: GPT-4o, Claude, Gemini & 200+ models discuss your question, then a moderator synthesizes the best answer. 13 tools including `consult_council`, `review_code`, `debug_issue`, and `design_architecture`. [GitHub](https://github.com/deadpixel/roundtable-dashboard) | [MCP Server](https://mcp.roundtable.now/mcp)
 - **[RunAPI](https://runapi.ai/mcp)** - Model discovery and AI image, video, music/audio, text-to-speech, and LLM jobs. [GitHub](https://github.com/runapi-ai/mcp) | `npx -y @runapi.ai/mcp`
+- **[traxy](https://traxy.ai)** - AI GTM engine for B2B teams to find B2B leads, run ICP prospecting, and execute LinkedIn and email outbound with optional user approval. [GitHub](https://github.com/traxy-ai/traxy-plugin) | [MCP Server](https://api.traxy.ai/api/v1/mcp)
 
 ### Social Media
 
