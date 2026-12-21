@@ -172,6 +172,7 @@ For cybersecurity, code quality, and vulnerability management.
 - **Postman** (102 downloads) - API testing & management
 - **Atlassian/Jira** (96 downloads) - Issue tracking integration
 - **Monday.com** (336 downloads) - Project management
+- **[ReMynd](https://github.com/move37-com/remynd-mcp)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### AI & ML
 
