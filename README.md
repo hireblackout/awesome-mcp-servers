@@ -194,6 +194,7 @@ For cybersecurity, code quality, and vulnerability management.
 ### Finance & Trading
 
 - **[Longbridge MCP](https://github.com/longbridge/longbridge-mcp)** - Official Longbridge brokerage MCP — 145 tools for US/HK real-time quotes, options, trading, fundamentals, IPO, alerts, DCA & portfolio. (streamable-http, OAuth 2.1) | [MCP Server](https://openapi.longbridge.com/mcp)
+- **[Mooncatcher Wire MCP](https://www.mooncatcherwire.com/agents/)** - Free hosted keyless MCP server delivering live crypto news ranked by market impact, topic pages, daily AI digest, and trading Signals.
 
 ---
 
