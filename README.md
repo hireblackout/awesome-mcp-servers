@@ -172,6 +172,7 @@ For cybersecurity, code quality, and vulnerability management.
 - **Postman** (102 downloads) - API testing & management
 - **Atlassian/Jira** (96 downloads) - Issue tracking integration
 - **Monday.com** (336 downloads) - Project management
+- **[Autotouch AI](https://www.autotouch.ai)** - Remote OAuth 2.0 Streamable HTTP MCP server for B2B sales engagement: query Research Tables, enrich leads, manage multichannel sequences (email, LinkedIn, AI dialer), and sync with Attio & HubSpot. [GitHub](https://github.com/Autotouch-AI/autotouch-mcp) | [MCP Server](https://app.autotouch.ai/api/connected-apps/mcp)
 
 ### AI & ML
 
