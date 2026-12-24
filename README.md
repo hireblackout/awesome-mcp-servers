@@ -194,6 +194,7 @@ For cybersecurity, code quality, and vulnerability management.
 ### Finance & Trading
 
 - **[Longbridge MCP](https://github.com/longbridge/longbridge-mcp)** - Official Longbridge brokerage MCP — 145 tools for US/HK real-time quotes, options, trading, fundamentals, IPO, alerts, DCA & portfolio. (streamable-http, OAuth 2.1) | [MCP Server](https://openapi.longbridge.com/mcp)
+- **[AI K-Stock Data](https://aikstockdata.com)** - Free remote MCP for Korean equities (KOSPI/KOSDAQ/KONEX): T+1 confirmed closes, DART disclosure timestamps and quarterly earnings, no API key or local install. (streamable-http) | [MCP Server](https://mcp.aikstockdata.com/mcp)
 
 ---
 
