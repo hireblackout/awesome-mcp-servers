@@ -172,6 +172,7 @@ For cybersecurity, code quality, and vulnerability management.
 - **Postman** (102 downloads) - API testing & management
 - **Atlassian/Jira** (96 downloads) - Issue tracking integration
 - **Monday.com** (336 downloads) - Project management
+- **[Eventtia MCP](https://www.eventtia.com/mcp-server/)** - Official remote MCP server with 51 tools to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant (OAuth 2.1). [GitHub](https://github.com/Eventtia/connect-mcp-server) | [MCP Server](https://connect-mcp.eventtia.com/mcp)
 
 ### AI & ML
 
@@ -399,3 +400,4 @@ MIT - Feel free to share, fork, and improve
 - Developer-reported token economics and setup experiences
 
 **Last verified:** December 16, 2025 | **Next update:** January 2026
+
