@@ -135,6 +135,7 @@ For cybersecurity, code quality, and vulnerability management.
 
 ## Tier 3: Database & Infrastructure
 
+- [IPtorch](https://iptorch.com/free-patent-search-connector) - Free public remote MCP server (`https://iptorch.com/mcp/open`) for mechanical patent prior-art search across US utility grants (1976+) and EP publications (Dec 1978+) with verbatim quoted passages and claim-chart links (also on [npm](https://www.npmjs.com/package/iptorch-mcp) and [PyPI](https://pypi.org/project/iptorch-mcp/)).
 ### Databases
 
 | MCP | Downloads | Best For | Note |
@@ -194,7 +195,6 @@ For cybersecurity, code quality, and vulnerability management.
 ### Finance & Trading
 
 - **[Longbridge MCP](https://github.com/longbridge/longbridge-mcp)** - Official Longbridge brokerage MCP — 145 tools for US/HK real-time quotes, options, trading, fundamentals, IPO, alerts, DCA & portfolio. (streamable-http, OAuth 2.1) | [MCP Server](https://openapi.longbridge.com/mcp)
-- **[IPtorch](https://iptorch.com/free-patent-search-connector)** - Free public remote MCP server (`https://iptorch.com/mcp/open`) for mechanical patent prior-art search across US utility grants (1976+) and EP publications (Dec 1978+) with verbatim quoted passages and claim-chart links (also on [npm](https://www.npmjs.com/package/iptorch-mcp) and [PyPI](https://pypi.org/project/iptorch-mcp/)).
 
 ---
 
