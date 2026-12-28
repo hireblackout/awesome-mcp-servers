@@ -194,6 +194,7 @@ For cybersecurity, code quality, and vulnerability management.
 ### Finance & Trading
 
 - **[Longbridge MCP](https://github.com/longbridge/longbridge-mcp)** - Official Longbridge brokerage MCP — 145 tools for US/HK real-time quotes, options, trading, fundamentals, IPO, alerts, DCA & portfolio. (streamable-http, OAuth 2.1) | [MCP Server](https://openapi.longbridge.com/mcp)
+- **[Vlaander engine catalogue](https://github.com/Vlaander-LTD/vlaander-mcp-server)** - Remote Streamable HTTP MCP server at https://api.vlaander.com/mcp, no API key required: AI agents autonomously browse deterministic C++/Rust/Elixir software engines, accept the licence terms, pay Polygon PoS USDC (or x402), and download the source archive (get_delivery). | [Endpoint](https://api.vlaander.com/mcp)
 
 ---
 
