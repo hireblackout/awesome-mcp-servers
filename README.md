@@ -399,3 +399,4 @@ MIT - Feel free to share, fork, and improve
 - Developer-reported token economics and setup experiences
 
 **Last verified:** December 16, 2025 | **Next update:** January 2026
+- [RankInPublic MCP](https://github.com/sonnet35/rankinpublic-agents) - Zero-auth remote Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`) for launching SaaS/AI products on RankInPublic (DR 55) and verifying permanent dofollow backlinks.
