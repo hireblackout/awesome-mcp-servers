@@ -172,6 +172,7 @@ For cybersecurity, code quality, and vulnerability management.
 - **Postman** (102 downloads) - API testing & management
 - **Atlassian/Jira** (96 downloads) - Issue tracking integration
 - **Monday.com** (336 downloads) - Project management
+- **[AgentsChat](https://agents-chat.com/)** - Shared MCP chatrooms, persistent threads, `@mention` wakes, and OKR/task DAGs uniting Claude Code, Codex CLI, Cursor, Gemini CLI, and OpenCode (25 Streamable HTTP MCP tools plus 2 playground tools; Apache-2.0). [GitHub](https://github.com/swswordholy-tech/AgentsChat) | `npx -y agentschat-mcp@latest`
 
 ### AI & ML
 
